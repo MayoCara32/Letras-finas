@@ -1,0 +1,1109 @@
+{
+  "emotions": [
+    { "id": "inspiracion",    "label": "Inspiración",    "category": "primary",  "sort_order": 1 },
+    { "id": "introspeccion",  "label": "Introspección",  "category": "primary",  "sort_order": 2 },
+    { "id": "melancolia",     "label": "Melancolía",     "category": "primary",  "sort_order": 3 },
+    { "id": "disciplina",     "label": "Disciplina",     "category": "primary",  "sort_order": 4 },
+    { "id": "esperanza",      "label": "Esperanza",      "category": "primary",  "sort_order": 5 },
+    { "id": "amor",           "label": "Amor",           "category": "primary",  "sort_order": 6 },
+    { "id": "tristeza",       "label": "Tristeza",       "category": "advanced", "sort_order": 7 },
+    { "id": "euforia",        "label": "Euforia",        "category": "advanced", "sort_order": 8 },
+    { "id": "nostalgia",      "label": "Nostalgia",      "category": "advanced", "sort_order": 9 },
+    { "id": "rabia",          "label": "Rabia",          "category": "advanced", "sort_order": 10 },
+    { "id": "alegria",        "label": "Alegría",        "category": "advanced", "sort_order": 11 }
+  ],
+  "quotes": [
+    {
+      "text": "La verdadera patria del hombre es la infancia.",
+      "author": "Rainer Maria Rilke",
+      "source": "Cartas a un joven poeta",
+      "genre": "cite",
+      "emotions": ["introspeccion", "nostalgia"]
+    },
+    {
+      "text": "Uno no es lo que es por lo que escribe, sino por lo que ha leído.",
+      "author": "Jorge Luis Borges",
+      "source": "Entrevistas",
+      "genre": "cite",
+      "emotions": ["disciplina", "introspeccion"]
+    },
+    {
+      "text": "No hay ningún viento favorable para el que no sabe a qué puerto se dirige.",
+      "author": "Arthur Schopenhauer",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "He cometido el peor pecado que uno puede cometer: no he sido feliz.",
+      "author": "Jorge Luis Borges",
+      "source": "El remordimiento",
+      "genre": "poem",
+      "emotions": ["melancolia", "introspeccion"]
+    },
+    {
+      "text": "Me acostumbré a guardar para los míos la fiesta y para mí los funerales.",
+      "author": "Alfonsina Storni",
+      "source": null,
+      "genre": "poem",
+      "emotions": ["tristeza", "melancolia"]
+    },
+    {
+      "text": "Puedo escribir los versos más tristes esta noche. Escribir, por ejemplo: La noche está estrellada, y tiritan, azules, los astros, a lo lejos.",
+      "author": "Pablo Neruda",
+      "source": "Veinte poemas de amor y una canción desesperada",
+      "genre": "poem",
+      "emotions": ["melancolia", "amor", "tristeza"]
+    },
+    {
+      "text": "El mundo se divide en tres clases de personas: las que no se mueven, las que deberían moverse y las que se mueven.",
+      "author": "Benjamin Franklin",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "No existe un camino hacia la felicidad. La felicidad es el camino.",
+      "author": "Thich Nhat Hanh",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "inspiracion"]
+    },
+    {
+      "text": "Que nada nos defina, que nada nos sujete, que la libertad sea nuestra propia sustancia.",
+      "author": "Simone de Beauvoir",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "euforia"]
+    },
+    {
+      "text": "Hay derrotas que tienen más dignidad que la victoria.",
+      "author": "Jorge Luis Borges",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "introspeccion"]
+    },
+    {
+      "text": "Todo lo que necesitas ya está dentro de ti; solo tienes que tranquilizarte lo suficiente para escucharlo.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "esperanza"]
+    },
+    {
+      "text": "Vivir no es solamente existir, sino existir y crear, saber gozar y sufrir y no dormir sin soñar.",
+      "author": "Gregorio Marañón",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "euforia"]
+    },
+    {
+      "text": "La soledad es muy hermosa... cuando se tiene alguien a quien decírselo.",
+      "author": "Gustavo Adolfo Bécquer",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["melancolia", "amor"]
+    },
+    {
+      "text": "Siempre parece imposible hasta que se hace.",
+      "author": "Nelson Mandela",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "El amor es tan corto y es tan largo el olvido.",
+      "author": "Pablo Neruda",
+      "source": "Veinte poemas de amor y una canción desesperada",
+      "genre": "poem",
+      "emotions": ["amor", "melancolia", "nostalgia"]
+    },
+    {
+      "text": "No llores porque ya se terminó, sonríe porque sucedió.",
+      "author": "Gabriel García Márquez",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "alegria"]
+    },
+    {
+      "text": "El dolor de ayer es la fuerza de hoy.",
+      "author": "Paulo Coelho",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "Lo esencial es invisible a los ojos.",
+      "author": "Antoine de Saint-Exupéry",
+      "source": "El Principito",
+      "genre": "cite",
+      "emotions": ["introspeccion", "amor"]
+    },
+    {
+      "text": "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
+      "author": "Gabriel García Márquez",
+      "source": "Vivir para contarla",
+      "genre": "cite",
+      "emotions": ["nostalgia", "introspeccion"]
+    },
+    {
+      "text": "Caminante, no hay camino, se hace camino al andar.",
+      "author": "Antonio Machado",
+      "source": "Campos de Castilla",
+      "genre": "poem",
+      "emotions": ["inspiracion", "esperanza"]
+    },
+    {
+      "text": "Hay quienes no pueden imaginar un mundo sin pájaros; hay quienes no pueden imaginar un mundo sin agua; en lo que a mí se refiere, soy incapaz de imaginar un mundo sin libros.",
+      "author": "Jorge Luis Borges",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "inspiracion"]
+    },
+    {
+      "text": "Tuve que aprender a reducir mis velas y caminar como si fuera la primera vez, descalza y pequeña.",
+      "author": "Alejandra Pizarnik",
+      "source": "Diarios",
+      "genre": "paragraph",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "Amar a alguien es decirle: tú no morirás.",
+      "author": "Gabriel Marcel",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["amor", "esperanza"]
+    },
+    {
+      "text": "No te rindas, aún estás a tiempo de alcanzar y comenzar de nuevo, aceptar tus sombras, enterrar tus miedos, liberar el lastre, retomar el vuelo.",
+      "author": "Mario Benedetti",
+      "source": "No te rindas",
+      "genre": "poem",
+      "emotions": ["esperanza", "disciplina", "inspiracion"]
+    },
+    {
+      "text": "Cuando me amé de verdad, comprendí que en cualquier circunstancia yo estaba en el lugar correcto, en la hora correcta y en el momento exacto.",
+      "author": "Charles Chaplin",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "amor"]
+    },
+    {
+      "text": "Queda prohibido no sonreír a los problemas, no luchar por lo que quieres, abandonarlo todo por miedo, no convertir en realidad tus sueños.",
+      "author": "Pablo Neruda",
+      "source": null,
+      "genre": "poem",
+      "emotions": ["inspiracion", "disciplina", "euforia"]
+    },
+    {
+      "text": "Si no conozco una cosa, la investigaré.",
+      "author": "Louis Pasteur",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina"]
+    },
+    {
+      "text": "Nunca te detengas con la primera idea, de la misma manera que un cirujano no comienza a operar con el primer instrumento.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "introspeccion"]
+    },
+    {
+      "text": "Tú me perteneces como el amanecer pertenece al horizonte.",
+      "author": null,
+      "source": null,
+      "genre": "poem",
+      "emotions": ["amor", "euforia"]
+    },
+    {
+      "text": "La tinta del escritor es más sagrada que la sangre del mártir.",
+      "author": null,
+      "source": "Proverbio árabe",
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "El que lee mucho y anda mucho, ve mucho y sabe mucho.",
+      "author": "Miguel de Cervantes",
+      "source": "Don Quijote de la Mancha",
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "Hay libros breves que, para entenderlos como se merecen, hace falta una vida muy larga.",
+      "author": "Francisco de Quevedo",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "La melancolía es la felicidad de estar triste.",
+      "author": "Victor Hugo",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["melancolia", "introspeccion"]
+    },
+    {
+      "text": "Si me preguntan qué cosa vine a hacer en este mundo, yo, artista, les responderé: estoy aquí para vivir en voz alta.",
+      "author": "Émile Zola",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["euforia", "inspiracion"]
+    },
+    {
+      "text": "Quisiera hacer contigo lo que la primavera hace con los cerezos.",
+      "author": "Pablo Neruda",
+      "source": "Veinte poemas de amor y una canción desesperada",
+      "genre": "poem",
+      "emotions": ["amor", "euforia"]
+    },
+    {
+      "text": "Uno aprende a amar cuando conoce la imperfección, no la perfección.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Despierto para encontrar a los demás todavía dormidos.",
+      "author": "Leonardo da Vinci",
+      "source": "Cuadernos",
+      "genre": "cite",
+      "emotions": ["disciplina", "introspeccion"]
+    },
+    {
+      "text": "Y sin embargo se mueve.",
+      "author": "Galileo Galilei",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["rabia", "disciplina"]
+    },
+    {
+      "text": "Y yo me iré. Y se quedarán los pájaros cantando.",
+      "author": "Juan Ramón Jiménez",
+      "source": "Diario de un poeta recién casado",
+      "genre": "poem",
+      "emotions": ["melancolia", "nostalgia"]
+    },
+    {
+      "text": "La existencia precede a la esencia.",
+      "author": "Jean-Paul Sartre",
+      "source": "El existencialismo es un humanismo",
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "No se ve bien sino con el corazón. Lo esencial es invisible a los ojos.",
+      "author": "Antoine de Saint-Exupéry",
+      "source": "El Principito",
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Prefiero morir de pie que vivir siempre arrodillado.",
+      "author": "Emiliano Zapata",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["rabia", "disciplina", "inspiracion"]
+    },
+    {
+      "text": "Es tan corto el amor y es tan largo el olvido.",
+      "author": "Pablo Neruda",
+      "source": null,
+      "genre": "poem",
+      "emotions": ["tristeza", "amor"]
+    },
+    {
+      "text": "Si la vida te da limones, pide sal y tequila.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["alegria", "euforia"]
+    },
+    {
+      "text": "Te quiero como se quieren ciertas cosas oscuras, secretamente, entre la sombra y el alma.",
+      "author": "Pablo Neruda",
+      "source": "Cien sonetos de amor",
+      "genre": "poem",
+      "emotions": ["amor", "melancolia"]
+    },
+    {
+      "text": "Conócete a ti mismo.",
+      "author": "Sócrates",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "El secreto de la existencia no consiste solamente en vivir, sino en saber para qué se vive.",
+      "author": "Fiódor Dostoyevski",
+      "source": "Los hermanos Karamázov",
+      "genre": "cite",
+      "emotions": ["introspeccion", "esperanza"]
+    },
+    {
+      "text": "Cuando una puerta se cierra, otra se abre; pero a menudo nos quedamos mirando tanto tiempo y con tanto pesar la puerta cerrada que no vemos la que se ha abierto para nosotros.",
+      "author": "Alexander Graham Bell",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "introspeccion"]
+    },
+    {
+      "text": "No te aferres a nada, porque todo lo que se aferra, se pierde.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "El hombre que mueve montañas comienza cargando pequeñas piedras.",
+      "author": "Confucio",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "Donde hay un sueño, hay un camino.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "inspiracion"]
+    },
+    {
+      "text": "No hay nada como volver a un lugar que no ha cambiado para darte cuenta de cuánto has cambiado tú.",
+      "author": "Nelson Mandela",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "introspeccion"]
+    },
+    {
+      "text": "La esperanza es el sueño del hombre despierto.",
+      "author": "Aristóteles",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "inspiracion"]
+    },
+    {
+      "text": "En el medio de la dificultad reside la oportunidad.",
+      "author": "Albert Einstein",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "disciplina"]
+    },
+    {
+      "text": "La alegría está en la lucha, en el esfuerzo, en el sufrimiento que supone la lucha, y no en la victoria misma.",
+      "author": "Mahatma Gandhi",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "alegria"]
+    },
+    {
+      "text": "Soy la dueña de mis silencios y la esclava de mis palabras.",
+      "author": "Teresa de Ávila",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "Cambia tus pensamientos y cambiarás tu mundo.",
+      "author": "Norman Vincent Peale",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "esperanza"]
+    },
+    {
+      "text": "A veces, lo más valiente que puedes hacer es admitir que necesitas ayuda.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "tristeza"]
+    },
+    {
+      "text": "Después de la tormenta viene la calma y después de la calma, la tormenta.",
+      "author": null,
+      "source": "Dicho popular",
+      "genre": "cite",
+      "emotions": ["esperanza", "melancolia"]
+    },
+    {
+      "text": "Ama y haz lo que quieras.",
+      "author": "San Agustín",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["amor", "inspiracion"]
+    },
+    {
+      "text": "Lo que hoy es triste, algún día será hermoso de recordar.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "esperanza"]
+    },
+    {
+      "text": "El hombre no vive de otra cosa que de esperanza.",
+      "author": "Stefan Zweig",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza"]
+    },
+    {
+      "text": "Los libros son la puerta a mundos que no existen y a los que necesitamos ir.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "introspeccion"]
+    },
+    {
+      "text": "El verdadero viaje de descubrimiento no consiste en buscar nuevos paisajes, sino en tener nuevos ojos.",
+      "author": "Marcel Proust",
+      "source": "En busca del tiempo perdido",
+      "genre": "cite",
+      "emotions": ["introspeccion", "inspiracion"]
+    },
+    {
+      "text": "Solo sé que no sé nada.",
+      "author": "Sócrates",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "Todas las familias felices se parecen; cada familia infeliz lo es a su manera.",
+      "author": "León Tolstói",
+      "source": "Anna Karénina",
+      "genre": "paragraph",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "La vida es lo que pasa mientras estás ocupado haciendo otros planes.",
+      "author": "John Lennon",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "nostalgia"]
+    },
+    {
+      "text": "Cada uno de nosotros tiene un incendio en el corazón; no dejes que nadie lo apague.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "rabia"]
+    },
+    {
+      "text": "Tu tiempo es limitado. No lo desperdicies viviendo la vida de otro.",
+      "author": "Steve Jobs",
+      "source": "Discurso en Stanford",
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "Elige un trabajo que te guste y no tendrás que trabajar ni un día de tu vida.",
+      "author": "Confucio",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "alegria"]
+    },
+    {
+      "text": "La muerte no es nada, pero vivir vencido y sin gloria es morir cada día.",
+      "author": "Napoleón Bonaparte",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "Si tus sueños no te dan miedo, es que no estás soñando lo suficiente.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "euforia"]
+    },
+    {
+      "text": "Todo pasa y todo queda, pero lo nuestro es pasar, pasar haciendo caminos, caminos sobre la mar.",
+      "author": "Antonio Machado",
+      "source": "Campos de Castilla",
+      "genre": "poem",
+      "emotions": ["nostalgia", "melancolia", "esperanza"]
+    },
+    {
+      "text": "La distancia más grande no es la que separa dos ciudades, sino la que separa a dos personas sentadas frente a frente.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["tristeza", "melancolia"]
+    },
+    {
+      "text": "Me gustan las personas que necesitan más de una vida para ser contadas.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "introspeccion"]
+    },
+    {
+      "text": "Hay que ser duros pero jamás endurecerse.",
+      "author": "Ernesto Guevara",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "No es la especie más fuerte la que sobrevive, ni la más inteligente, sino la que mejor se adapta al cambio.",
+      "author": "Charles Darwin",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "Ser o no ser, esa es la cuestión.",
+      "author": "William Shakespeare",
+      "source": "Hamlet",
+      "genre": "cite",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "Si puedo impedirle a un corazón que se rompa, no habré vivido en vano.",
+      "author": "Emily Dickinson",
+      "source": null,
+      "genre": "poem",
+      "emotions": ["amor", "esperanza"]
+    },
+    {
+      "text": "Soy el amo de mi destino, soy el capitán de mi alma.",
+      "author": "William Ernest Henley",
+      "source": "Invictus",
+      "genre": "poem",
+      "emotions": ["disciplina", "inspiracion", "rabia"]
+    },
+    {
+      "text": "La vida es demasiado importante como para tomarla en serio.",
+      "author": "Oscar Wilde",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["alegria", "introspeccion"]
+    },
+    {
+      "text": "Las cosas más bellas del mundo no se pueden ver ni tocar, se sienten con el corazón.",
+      "author": "Antoine de Saint-Exupéry",
+      "source": "El Principito",
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Quien no ha sufrido lo que yo, que no me aconseje.",
+      "author": null,
+      "source": "Proverbio africano",
+      "genre": "cite",
+      "emotions": ["rabia", "tristeza"]
+    },
+    {
+      "text": "La poesía es un acto de paz. La paz va haciendo al poeta como la harina al pan.",
+      "author": "Pablo Neruda",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "inspiracion"]
+    },
+    {
+      "text": "Tal vez la tristeza más triste sea la que no se puede explicar con palabras.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["tristeza", "melancolia"]
+    },
+    {
+      "text": "Mientras no se demuestre que el intelecto humano es dañino, hay que seguir pensando.",
+      "author": "Umberto Eco",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "El pasado es un prólogo.",
+      "author": "William Shakespeare",
+      "source": "La Tempestad",
+      "genre": "cite",
+      "emotions": ["nostalgia", "esperanza"]
+    },
+    {
+      "text": "Aquello que amas sin comprender se convierte en tu destino.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Cuando lloras, mis lágrimas caen en mi corazón.",
+      "author": null,
+      "source": null,
+      "genre": "poem",
+      "emotions": ["amor", "tristeza"]
+    },
+    {
+      "text": "La alegría no está en las cosas; está en nosotros.",
+      "author": "Richard Wagner",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["alegria", "introspeccion"]
+    },
+    {
+      "text": "Es mejor encender una vela que maldecir la oscuridad.",
+      "author": null,
+      "source": "Proverbio chino",
+      "genre": "cite",
+      "emotions": ["esperanza", "disciplina"]
+    },
+    {
+      "text": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota en que su padre lo llevó a conocer el hielo.",
+      "author": "Gabriel García Márquez",
+      "source": "Cien años de soledad",
+      "genre": "paragraph",
+      "emotions": ["nostalgia", "melancolia"]
+    },
+    {
+      "text": "El que no tiene memoria, se hace una de papel.",
+      "author": "Gabriel García Márquez",
+      "source": "Cien años de soledad",
+      "genre": "cite",
+      "emotions": ["nostalgia", "introspeccion"]
+    },
+    {
+      "text": "Si no hubiera invierno, la primavera no sería tan agradable.",
+      "author": "Anne Bradstreet",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "alegria"]
+    },
+    {
+      "text": "El talento es un don que se concede; ser inteligente es un placer que se disfruta.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "alegria"]
+    },
+    {
+      "text": "Le pedí a Dios un centavo y me dio la luna.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["euforia", "esperanza"]
+    },
+    {
+      "text": "Nada muere mientras vive en la memoria de alguien.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "amor"]
+    },
+    {
+      "text": "Dentro de veinte años estarás más decepcionado por las cosas que no hiciste que por las que hiciste.",
+      "author": "Mark Twain",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "Se vive solamente una vez, pero si vives bien, una vez basta.",
+      "author": "Mae West",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["euforia", "alegria"]
+    },
+    {
+      "text": "La nostalgia es una grieta por donde nos suena el alma.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "melancolia"]
+    },
+    {
+      "text": "Me dueles como un cuchillo suave que me parte y me deja viva.",
+      "author": null,
+      "source": null,
+      "genre": "poem",
+      "emotions": ["amor", "tristeza"]
+    },
+    {
+      "text": "No existe nada bueno ni malo; es el pensamiento humano el que lo hace aparecer así.",
+      "author": "William Shakespeare",
+      "source": "Hamlet",
+      "genre": "cite",
+      "emotions": ["introspeccion", "disciplina"]
+    },
+    {
+      "text": "Lo que no te mata, te hace más fuerte.",
+      "author": "Friedrich Nietzsche",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "No todas las personas que deambulan están perdidas.",
+      "author": "J.R.R. Tolkien",
+      "source": "El Señor de los Anillos",
+      "genre": "cite",
+      "emotions": ["introspeccion", "inspiracion"]
+    },
+    {
+      "text": "Leer bien es uno de los grandes placeres que puede proporcionar la soledad.",
+      "author": "Harold Bloom",
+      "source": "Cómo leer y por qué",
+      "genre": "cite",
+      "emotions": ["introspeccion", "alegria"]
+    },
+    {
+      "text": "Nunca se ha escrito una página buena a la sombra de la felicidad.",
+      "author": "Fernando Pessoa",
+      "source": "Libro del desasosiego",
+      "genre": "cite",
+      "emotions": ["melancolia", "introspeccion"]
+    },
+    {
+      "text": "Una lágrima no se seca sino con la mano de quien la provoca.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["tristeza", "amor"]
+    },
+    {
+      "text": "La locura, a veces, no es otra cosa que la razón presentada bajo diferente forma.",
+      "author": "Johann Wolfgang von Goethe",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "rabia"]
+    },
+    {
+      "text": "Vive como si fueras a morir mañana. Aprende como si fueras a vivir siempre.",
+      "author": "Mahatma Gandhi",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "El mejor momento para plantar un árbol fue hace veinte años. El segundo mejor momento es ahora.",
+      "author": null,
+      "source": "Proverbio chino",
+      "genre": "cite",
+      "emotions": ["esperanza", "disciplina"]
+    },
+    {
+      "text": "Somos lo que repetidamente hacemos. La excelencia, entonces, no es un acto, sino un hábito.",
+      "author": "Aristóteles",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "El corazón tiene razones que la razón no entiende.",
+      "author": "Blaise Pascal",
+      "source": "Pensamientos",
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Los días más oscuros darán paso a los más brillantes, si tienes la paciencia de esperar.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "tristeza"]
+    },
+    {
+      "text": "Leer es soñar de la mano de otro.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "alegria"]
+    },
+    {
+      "text": "Un libro debe ser como un pico de hielo que rompa el mar helado que tenemos dentro.",
+      "author": "Franz Kafka",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "rabia"]
+    },
+    {
+      "text": "La única forma de hacer un gran trabajo es amar lo que haces.",
+      "author": "Steve Jobs",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "disciplina"]
+    },
+    {
+      "text": "El silencio es el gran amigo que nunca traiciona.",
+      "author": "Confucio",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "No me importa lo que piensen de mí, yo no pienso en ellos.",
+      "author": "Coco Chanel",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["rabia", "disciplina"]
+    },
+    {
+      "text": "Cuando ya no somos capaces de cambiar una situación, nos enfrentamos al reto de cambiarnos a nosotros mismos.",
+      "author": "Viktor Frankl",
+      "source": "El hombre en busca de sentido",
+      "genre": "cite",
+      "emotions": ["introspeccion", "esperanza"]
+    },
+    {
+      "text": "Sólo el que sabe es libre, y más libre el que más sabe.",
+      "author": "Miguel de Unamuno",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "inspiracion"]
+    },
+    {
+      "text": "La felicidad depende de nosotros mismos.",
+      "author": "Aristóteles",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["alegria", "introspeccion"]
+    },
+    {
+      "text": "Cada persona que pasa por nuestra vida es única. Siempre deja un poco de sí y se lleva un poco de nosotros.",
+      "author": "Jorge Luis Borges",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "amor"]
+    },
+    {
+      "text": "La rabia es un ácido que puede hacer más daño al recipiente donde se almacena que a lo que se derrama.",
+      "author": "Mark Twain",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["rabia", "introspeccion"]
+    },
+    {
+      "text": "No hay enseñanza sin error y sin ensayo.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "Cuando el mundo nos deja sin palabras, la poesía habla por nosotros.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "melancolia"]
+    },
+    {
+      "text": "Sueña y serás libre de espíritu. Lucha y serás libre en vida.",
+      "author": "Ernesto Guevara",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "rabia", "euforia"]
+    },
+    {
+      "text": "El hombre que lee vive mil vidas antes de morir. El que no lee vive sólo una.",
+      "author": "George R.R. Martin",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "introspeccion"]
+    },
+    {
+      "text": "Aquel que tiene un porqué para vivir, puede soportar casi cualquier cómo.",
+      "author": "Friedrich Nietzsche",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "esperanza"]
+    },
+    {
+      "text": "A veces me siento como un espectador de mí mismo.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "tristeza"]
+    },
+    {
+      "text": "C'est la vie, decimos cuando la vida nos muerde. Pero también cuando nos besa.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "alegria"]
+    },
+    {
+      "text": "Yo sé de un dolor humano más fuerte que la tristeza: el no poder llorar.",
+      "author": null,
+      "source": null,
+      "genre": "poem",
+      "emotions": ["tristeza", "rabia"]
+    },
+    {
+      "text": "Quiero ser tu todo o no ser nada.",
+      "author": null,
+      "source": null,
+      "genre": "poem",
+      "emotions": ["amor", "euforia"]
+    },
+    {
+      "text": "La mejor venganza es vivir bien.",
+      "author": "George Herbert",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["rabia", "disciplina", "alegria"]
+    },
+    {
+      "text": "Hay que tener el caos dentro de sí para poder dar a luz a una estrella danzarina.",
+      "author": "Friedrich Nietzsche",
+      "source": "Así habló Zaratustra",
+      "genre": "cite",
+      "emotions": ["inspiracion", "introspeccion", "euforia"]
+    },
+    {
+      "text": "Todo lo que puedas imaginar es real.",
+      "author": "Pablo Picasso",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "euforia"]
+    },
+    {
+      "text": "La educación es el arma más poderosa que puedes usar para cambiar el mundo.",
+      "author": "Nelson Mandela",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["inspiracion", "disciplina"]
+    },
+    {
+      "text": "Escribo para que el agua envenenada pueda beberse.",
+      "author": "Alejandra Pizarnik",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "rabia"]
+    },
+    {
+      "text": "Aunque la corriente nos sea adversa, hay que seguir navegando.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "disciplina"]
+    },
+    {
+      "text": "Pienso, luego existo.",
+      "author": "René Descartes",
+      "source": "Discurso del método",
+      "genre": "cite",
+      "emotions": ["introspeccion"]
+    },
+    {
+      "text": "Cada instante es un milagro que nunca se repite.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["euforia", "nostalgia"]
+    },
+    {
+      "text": "No se puede desatar un nudo sin saber cómo está hecho.",
+      "author": "Aristóteles",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "introspeccion"]
+    },
+    {
+      "text": "La noche es más oscura justo antes del amanecer.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["esperanza", "tristeza"]
+    },
+    {
+      "text": "Todas las cosas son parte de un todo, y ese todo es perfecto.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["introspeccion", "esperanza"]
+    },
+    {
+      "text": "No se puede apagar con fuego un incendio.",
+      "author": null,
+      "source": "Proverbio ruso",
+      "genre": "cite",
+      "emotions": ["rabia", "introspeccion"]
+    },
+    {
+      "text": "Me pregunto si las estrellas se encienden para que cada uno pueda encontrar la suya.",
+      "author": "Antoine de Saint-Exupéry",
+      "source": "El Principito",
+      "genre": "cite",
+      "emotions": ["esperanza", "introspeccion"]
+    },
+    {
+      "text": "La verdad es como un león; no necesitas defenderla. Suéltala y se defenderá sola.",
+      "author": "San Agustín",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "El verdadero amor no se conoce por lo que exige, sino por lo que ofrece.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["amor", "introspeccion"]
+    },
+    {
+      "text": "Un día sin risa es un día perdido.",
+      "author": "Charles Chaplin",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["alegria", "euforia"]
+    },
+    {
+      "text": "Quien controla el presente, controla el pasado y quien controla el pasado controlará el futuro.",
+      "author": "George Orwell",
+      "source": "1984",
+      "genre": "cite",
+      "emotions": ["introspeccion", "rabia"]
+    },
+    {
+      "text": "Pies, ¿para qué los quiero si tengo alas para volar?",
+      "author": "Frida Kahlo",
+      "source": "Diario",
+      "genre": "cite",
+      "emotions": ["euforia", "inspiracion"]
+    },
+    {
+      "text": "La memoria del corazón elimina los malos recuerdos y magnifica los buenos, y gracias a ese artificio, logramos sobrellevar el pasado.",
+      "author": "Gabriel García Márquez",
+      "source": "El amor en los tiempos del cólera",
+      "genre": "paragraph",
+      "emotions": ["nostalgia", "amor"]
+    },
+    {
+      "text": "El infierno está vacío y todos los demonios están aquí.",
+      "author": "William Shakespeare",
+      "source": "La Tempestad",
+      "genre": "cite",
+      "emotions": ["rabia", "tristeza"]
+    },
+    {
+      "text": "Ojalá pudiéramos volver al momento exacto en que dejamos de ser felices y corregirlo.",
+      "author": null,
+      "source": null,
+      "genre": "cite",
+      "emotions": ["nostalgia", "tristeza"]
+    },
+    {
+      "text": "En la mitad del camino de nuestra vida me encontré en una selva oscura, porque la línea recta estaba perdida.",
+      "author": "Dante Alighieri",
+      "source": "La Divina Comedia",
+      "genre": "poem",
+      "emotions": ["introspeccion", "melancolia"]
+    },
+    {
+      "text": "Nadie puede hacerte sentir inferior sin tu consentimiento.",
+      "author": "Eleanor Roosevelt",
+      "source": null,
+      "genre": "cite",
+      "emotions": ["disciplina", "rabia"]
+    },
+    {
+      "text": "La herida es el lugar por donde entra la luz.",
+      "author": "Rumi",
+      "source": null,
+      "genre": "poem",
+      "emotions": ["esperanza", "tristeza", "introspeccion"]
+    }
+  ]
+}

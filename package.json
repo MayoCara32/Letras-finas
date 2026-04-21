@@ -1,0 +1,51 @@
+{
+  "name": "letras-quietas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frases literarias con intención. App de escritorio minimalista.",
+  "author": "Letras Quietas",
+  "main": "electron-main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "vite build && electron .",
+    "electron:build": "vite build && electron-builder --win",
+    "start": "electron ."
+  },
+  "build": {
+    "appId": "com.letrasquietas.app",
+    "productName": "Letras Quietas",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron-main.js",
+      "public/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "public/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "installerSidebar": null,
+      "shortcutName": "Letras Quietas"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.0"
+  }
+}
